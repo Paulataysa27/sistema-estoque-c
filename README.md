@@ -15,7 +15,7 @@ Sistema de gerenciamento de estoque via terminal desenvolvido em **Linguagem C**
 - Manipulação e persistência de arquivos (`FILE *`, `fopen`, `fprintf`, `fscanf`)
 
 ## 📸 Demonstração no Terminal
-![Demonstração do Sistema de Estoque](demo.jpg)
+![Demonstração do Sistema de Estoque](demo.jpeg)
 
 ## 💻 Como Compilar e Executar
 ```bash
