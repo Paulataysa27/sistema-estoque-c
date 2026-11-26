@@ -14,6 +14,9 @@ Sistema de gerenciamento de estoque via terminal desenvolvido em **Linguagem C**
 - Modularização de código com funções (`void` e retornos tipados)
 - Manipulação e persistência de arquivos (`FILE *`, `fopen`, `fprintf`, `fscanf`)
 
+## 📸 Demonstração no Terminal
+![Demonstração do Sistema de Estoque](demo.jpg)
+
 ## 💻 Como Compilar e Executar
 ```bash
 gcc portifolio.c -o portifolio
